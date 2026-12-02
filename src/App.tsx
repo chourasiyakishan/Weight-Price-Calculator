@@ -172,14 +172,14 @@ export default function App() {
         </header>
 
         {/* Main Grid: Inputs (Top on mobile / Left on desktop) and Results (Bottom on mobile / Right on desktop) */}
-        <div className="mt-2.5 sm:mt-6 grid grid-cols-1 lg:grid-cols-12 gap-2.5 sm:gap-8 lg:gap-10 items-start">
+        <div className="mt-3.5 sm:mt-7 grid grid-cols-1 lg:grid-cols-12 gap-3.5 sm:gap-9 lg:gap-11 items-start">
           {/* Inputs Section */}
           <section
-            className={`lg:col-span-6 rounded-xl sm:rounded-2xl p-2.5 sm:p-7 transition-all ${
+            className={`lg:col-span-6 rounded-xl sm:rounded-2xl p-3 sm:p-7 transition-all ${
               darkMode ? 'bg-[#15161a] border border-[#252830]' : 'bg-slate-50/80 border border-slate-200'
             }`}
           >
-            <div className="flex items-center justify-between mb-1.5 sm:mb-5">
+            <div className="flex items-center justify-between mb-2 sm:mb-5">
               <span className="text-[11px] sm:text-xs font-extrabold uppercase tracking-widest text-zinc-400 dark:text-zinc-500">
                 INPUTS
               </span>
@@ -197,7 +197,7 @@ export default function App() {
               )}
             </div>
 
-            <div className="space-y-2.5 sm:space-y-7">
+            <div className="space-y-3.5 sm:space-y-8">
               {/* Field 1: Item Price per Kg */}
               <div className="space-y-1.5 sm:space-y-3">
                 <label className="block text-xs sm:text-sm font-semibold text-zinc-700 dark:text-zinc-300">
@@ -205,7 +205,7 @@ export default function App() {
                 </label>
                 <div className="relative">
                   <div className="absolute inset-y-0 left-0 pl-3 sm:pl-3.5 flex items-center pointer-events-none text-zinc-400 dark:text-zinc-500">
-                    <IndianRupee className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                    <IndianRupee className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
                   </div>
                   <input
                     type="number"
@@ -214,7 +214,7 @@ export default function App() {
                     onChange={(e) => setPricePerKg(e.target.value)}
                     onWheel={(e) => e.currentTarget.blur()}
                     placeholder="Enter rate per kg"
-                    className={`w-full text-sm sm:text-lg font-bold pl-8 sm:pl-9 pr-8 py-1.5 sm:py-3 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
+                    className={`w-full text-base sm:text-xl font-bold pl-9 sm:pl-10 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
                       darkMode
                         ? 'bg-[#1a1c22] border-[#2e323c] text-white placeholder:text-zinc-600 focus:border-amber-500/70 focus:bg-[#1f2229]'
                         : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-amber-500 focus:bg-white'
@@ -256,7 +256,7 @@ export default function App() {
               </div>
 
               {/* Field 2: Desired Number */}
-              <div className="space-y-1.5 sm:space-y-3 pt-2.5 sm:pt-6 border-t border-zinc-200/80 dark:border-zinc-800/80">
+              <div className="space-y-1.5 sm:space-y-3 pt-3.5 sm:pt-7 border-t border-zinc-200/80 dark:border-zinc-800/80">
                 <label className="block text-xs sm:text-sm font-semibold text-zinc-700 dark:text-zinc-300">
                   Desired Number (Rupees or Grams)
                 </label>
@@ -268,7 +268,7 @@ export default function App() {
                     onChange={(e) => setDesiredVal(e.target.value)}
                     onWheel={(e) => e.currentTarget.blur()}
                     placeholder="Enter ₹ or grams"
-                    className={`w-full text-sm sm:text-lg font-bold pl-3.5 pr-8 py-1.5 sm:py-3 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
+                    className={`w-full text-base sm:text-xl font-bold pl-3.5 sm:pl-4 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
                       darkMode
                         ? 'bg-[#1a1c22] border-[#2e323c] text-white placeholder:text-zinc-600 focus:border-amber-500/70 focus:bg-[#1f2229]'
                         : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-amber-500 focus:bg-white'
@@ -312,11 +312,11 @@ export default function App() {
           </section>
 
           {/* Two Output Cards: Always Side-by-Side (Mobile & Desktop) */}
-          <section className="lg:col-span-6 grid grid-cols-2 gap-2.5 sm:gap-6 lg:self-start">
+          <section className="lg:col-span-6 grid grid-cols-2 gap-3 sm:gap-6 lg:self-start">
             {/* Output Card 1: Quantity for ₹X */}
             <motion.div
               layout
-              className={`rounded-xl sm:rounded-2xl p-2.5 sm:p-6 lg:min-h-[340px] flex flex-col justify-between transition-all relative overflow-hidden border-2 min-w-0 ${
+              className={`rounded-xl sm:rounded-2xl p-2.5 sm:p-6 lg:min-h-[352px] flex flex-col justify-between transition-all relative overflow-hidden border-2 min-w-0 ${
                 darkMode
                   ? 'bg-[#1c1815] border-[#5a2e16]/80 text-zinc-100 shadow-lg shadow-orange-950/20'
                   : 'bg-[#fffaf5] border-[#fed7aa] text-zinc-800 shadow-md'
@@ -368,7 +368,7 @@ export default function App() {
             {/* Output Card 2: Price for X grams */}
             <motion.div
               layout
-              className={`rounded-xl sm:rounded-2xl p-2.5 sm:p-6 lg:min-h-[340px] flex flex-col justify-between transition-all relative overflow-hidden border-2 min-w-0 ${
+              className={`rounded-xl sm:rounded-2xl p-2.5 sm:p-6 lg:min-h-[352px] flex flex-col justify-between transition-all relative overflow-hidden border-2 min-w-0 ${
                 darkMode
                   ? 'bg-[#141b17] border-[#1b4332]/90 text-zinc-100 shadow-lg shadow-emerald-950/20'
                   : 'bg-[#f2fcf6] border-[#6ee7b7] text-zinc-800 shadow-md'
@@ -418,7 +418,7 @@ export default function App() {
         </div>
 
         {/* Footer info note */}
-        <footer className="mt-2.5 sm:mt-9 pt-2 sm:pt-5 border-t border-zinc-200 dark:border-zinc-800/60 flex flex-wrap items-center justify-between text-[11px] sm:text-xs text-zinc-400 dark:text-zinc-500 gap-2">
+        <footer className="mt-3.5 sm:mt-10 pt-2.5 sm:pt-5 border-t border-zinc-200 dark:border-zinc-800/60 flex flex-wrap items-center justify-between text-[11px] sm:text-xs text-zinc-400 dark:text-zinc-500 gap-2">
           <span>Real-time calculation on typing & quick chip selection</span>
           <span className="font-semibold">• Kishan Chourasiya •</span>
         </footer>
