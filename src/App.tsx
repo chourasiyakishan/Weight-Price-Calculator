@@ -204,8 +204,8 @@ export default function App() {
                   Item Price per Kg (₹)
                 </label>
                 <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 sm:pl-3.5 flex items-center pointer-events-none text-zinc-400 dark:text-zinc-500">
-                    <IndianRupee className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
+                  <div className="absolute inset-y-0 left-0 pl-3 sm:pl-4 flex items-center pointer-events-none text-zinc-400 dark:text-zinc-500">
+                    <IndianRupee className="w-[18px] h-[18px] sm:w-5 sm:h-5" />
                   </div>
                   <input
                     type="number"
@@ -214,7 +214,7 @@ export default function App() {
                     onChange={(e) => setPricePerKg(e.target.value)}
                     onWheel={(e) => e.currentTarget.blur()}
                     placeholder="Enter rate per kg"
-                    className={`w-full text-base sm:text-xl font-bold pl-9 sm:pl-10 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
+                    className={`w-full text-lg sm:text-2xl font-bold pl-9 sm:pl-11 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums placeholder:text-sm sm:placeholder:text-base placeholder:font-semibold ${
                       darkMode
                         ? 'bg-[#1a1c22] border-[#2e323c] text-white placeholder:text-zinc-600 focus:border-amber-500/70 focus:bg-[#1f2229]'
                         : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-amber-500 focus:bg-white'
@@ -232,7 +232,7 @@ export default function App() {
                 </div>
 
                 {/* Quick Options for Price per Kg (4x4 grid on both mobile & desktop) */}
-                <div className="grid grid-cols-4 gap-1 sm:gap-2 pt-0.5">
+                <div className="grid grid-cols-4 gap-2 pt-1">
                   {PRICE_OPTIONS.map((val) => {
                     const isSelected = pricePerKg === String(val);
                     return (
@@ -240,7 +240,7 @@ export default function App() {
                         key={val}
                         type="button"
                         onClick={() => setPricePerKg(String(val))}
-                        className={`py-1 sm:py-2 px-1.5 sm:px-2.5 text-[11px] sm:text-xs font-bold rounded-md sm:rounded-lg border transition-all text-center tabular-nums whitespace-nowrap ${
+                        className={`py-2 px-1 sm:px-2.5 text-[13px] min-[390px]:text-sm sm:text-xs font-bold leading-tight rounded-lg border transition-all text-center tabular-nums whitespace-nowrap active:scale-95 ${
                           isSelected
                             ? 'bg-amber-500 text-black border-amber-400 shadow-md shadow-amber-500/20 scale-[1.03]'
                             : darkMode
@@ -268,7 +268,7 @@ export default function App() {
                     onChange={(e) => setDesiredVal(e.target.value)}
                     onWheel={(e) => e.currentTarget.blur()}
                     placeholder="Enter ₹ or grams"
-                    className={`w-full text-base sm:text-xl font-bold pl-3.5 sm:pl-4 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums ${
+                    className={`w-full text-lg sm:text-2xl font-bold pl-3.5 sm:pl-4 pr-9 py-2 sm:py-3.5 rounded-lg sm:rounded-xl border-2 transition-all outline-none tabular-nums placeholder:text-sm sm:placeholder:text-base placeholder:font-semibold ${
                       darkMode
                         ? 'bg-[#1a1c22] border-[#2e323c] text-white placeholder:text-zinc-600 focus:border-amber-500/70 focus:bg-[#1f2229]'
                         : 'bg-white border-slate-200 text-slate-900 placeholder:text-slate-400 focus:border-amber-500 focus:bg-white'
@@ -286,7 +286,7 @@ export default function App() {
                 </div>
 
                 {/* Quick Options for Desired Number (4x4 grid on both mobile & desktop) */}
-                <div className="grid grid-cols-4 gap-1 sm:gap-2 pt-0.5">
+                <div className="grid grid-cols-4 gap-2 pt-1">
                   {DESIRED_OPTIONS.map((val) => {
                     const isSelected = desiredVal === String(val);
                     return (
@@ -294,7 +294,7 @@ export default function App() {
                         key={val}
                         type="button"
                         onClick={() => setDesiredVal(String(val))}
-                        className={`py-1 sm:py-2 px-1.5 sm:px-2.5 text-[11px] sm:text-xs font-bold rounded-md sm:rounded-lg border transition-all text-center tabular-nums whitespace-nowrap ${
+                        className={`py-2 px-1 sm:px-2.5 text-[13px] min-[390px]:text-sm sm:text-xs font-bold leading-tight rounded-lg border transition-all text-center tabular-nums whitespace-nowrap active:scale-95 ${
                           isSelected
                             ? 'bg-amber-500 text-black border-amber-400 shadow-md shadow-amber-500/20 scale-[1.03]'
                             : darkMode
